@@ -1,0 +1,6 @@
+{
+  "NestAwsCdkStack": {
+    "ApiUrl": "https://ud66niq170.execute-api.eu-central-1.amazonaws.com/prod/",
+    "NestApiEndpoint3F51B14E": "https://ud66niq170.execute-api.eu-central-1.amazonaws.com/prod/"
+  }
+}
